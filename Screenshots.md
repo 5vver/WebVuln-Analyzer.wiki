@@ -1,6 +1,6 @@
 
 ![dark](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/393bfa3b-bcee-4e0f-be04-d1ceb4fc5265)
-![dark2](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/f2b733d3-5cbc-4525-a741-2723a4531734)
+![dark2](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/f170884f-8c18-403f-982a-6d9c94274ab5)
 ![dark3](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/ba9d1205-4d0a-4107-8322-fe43ed88d95e)
 ![dark4](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/348ab86e-b7fb-4d7f-92a6-1399861ecafb)
 ![dark5](https://github.com/5vver/WebVuln-Analyzer/assets/68349735/17e11f44-7e5a-40fb-a840-6bf6283673ee)
